@@ -1,11 +1,12 @@
-╭──────────────────────────────────╮
-│   👋 WELCOME TO MY PROFILE       │
-│                                  │
-│   Hi, I'm Sagar Kuranagi         │
-│   Full Stack Developer           │
-│                                  │
-│   Build • Learn • Ship • Repeat  │
-╰──────────────────────────────────╯
+
+   👋 WELCOME TO MY PROFILE       
+                                  
+  Hi, I'm Sagar Kuranagi 
+  
+   Full Stack Developer     
+   
+   Build • Learn • Ship • Repeat  
+
 # 💫 About Me:
 💻 Full Stack Developer who enjoys turning ideas into real, working products.<br><br>🚀 I love building projects from frontend to backend, experimenting with new technologies, and learning by shipping.<br><br>🧠 Interested in:<br>→ Full Stack Development<br>→ React & Modern Web Technologies<br>→ Backend & APIs<br>→ Scalable Applications<br>→ Clean, maintainable code<br><br>🌱 Currently learning:<br>→ Improving my frontend & backend skills<br>→ Exploring new tools and technologies<br>→ Building real-world projects<br><br>🎯 2026 Mission:<br>→ Build more projects<br>→ Ship consistently<br>→ Learn something new every day<br>→ Write and share what I learn<br><br>⚡ Build. Learn. Ship. Repeat.
 
